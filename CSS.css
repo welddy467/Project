@@ -1,0 +1,41 @@
+body{
+    background-color: black;
+}
+
+
+h1{
+    color: white;
+    margin-top: 150px;
+    margin-left: 150px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h2{
+    color: white;
+    margin-top: 60px;
+    margin-left: 200px;
+        font-family: Arial, Helvetica, sans-serif;
+
+}
+
+#qw{
+    margin-top: 10px;
+        margin-left: 250px;
+            font-family: Arial, Helvetica, sans-serif;
+
+}
+
+
+h3{
+    color: white;
+    margin-left: 200px;
+        font-family: Arial, Helvetica, sans-serif;
+
+}
+
+
+#zxc{
+    margin-left: 250px;
+        font-family: Arial, Helvetica, sans-serif;
+
+}
